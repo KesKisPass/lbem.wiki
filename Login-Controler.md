@@ -3,6 +3,7 @@ Summary
 * [Create new user](https://github.com/KesKisPass/lbem/wiki/Login-Controler#create-a-new-user)
 * [Retrieve form to authenticate](/KesKisPass/lbem/wiki/Login-Controler#retrieve-the-form-to-authenticate)
 * [Authenticate](/KesKisPass/lbem/wiki/Login-Controler#authenticate)
+* [Log out](/KesKisPass/lbem/wiki/Login-Controler#log-out)
 
 
 ***
