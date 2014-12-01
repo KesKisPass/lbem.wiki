@@ -2,6 +2,7 @@ Summary
 * [Retrieve form to create new user](/KesKisPass/lbem/wiki/Login-Controler#retrieve-the-form-to-create-a-new-user)
 * [Create new user](https://github.com/KesKisPass/lbem/wiki/Login-Controler#create-a-new-user)
 * [Retrieve form to authenticate](/KesKisPass/lbem/wiki/Login-Controler#retrieve-the-form-to-authenticate)
+* [Authenticate](/KesKisPass/lbem/wiki/Login-Controler#authenticate)
 
 
 ***
@@ -27,7 +28,7 @@ field* | String | the value for field*
 
 type | returns
 :--- | :---
-JSON String | `{ "succes" => true/false , "text" => "" }`
+JSON String | `{ "success" => true|false , "text" => "" }`
 
 
 
@@ -41,3 +42,14 @@ type | returns
 :--- | :---
 JSON String | `{ "fields" => [ "", ... ] }`
 
+
+
+### Authenticate
+<pre><strong>POST</strong> /login/check</pre>
+params | type | description
+:--- | :--- | :---
+field* | String | the value for field*
+
+type | returns
+:--- | :---
+JSON String | `{ "success" => true|false }`
