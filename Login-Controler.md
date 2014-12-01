@@ -3,6 +3,9 @@ Summary
 * [Create new user](https://github.com/KesKisPass/lbem/wiki/Login-Controler#create-a-new-user)
 
 
+***
+
+
 ### Retrieve the form to create a new user
 <pre><strong>GET</strong> /login/create/form</pre>
 params | type | description
