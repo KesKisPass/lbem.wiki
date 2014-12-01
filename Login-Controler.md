@@ -1,4 +1,7 @@
-## Login Controler
+Summary
+* [Retrieve form to create new user](/KesKisPass/lbem/wiki/Login-Controler#retrieve-the-form-to-create-a-new-user)
+* [Create new user](https://github.com/KesKisPass/lbem/wiki/Login-Controler#create-a-new-user)
+
 
 ### Retrieve the form to create a new user
 <pre><strong>GET</strong> /login/create/form</pre>
@@ -14,7 +17,7 @@ JSON String | `{ "fields" => [ "", ... ] }`
 <pre><strong>POST</strong> /login/create</pre>
 params | type | description
 :--- | :--- | :---
-field* | String | *: the name of each required field
+field* | String | the value for field*
 
 type | returns
 :--- | :---
