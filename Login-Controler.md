@@ -53,3 +53,17 @@ field* | String | the value for field*
 type | returns
 :--- | :---
 JSON String | `{ "success" => true|false }`
+
+
+
+### Log out
+<pre><strong>DELETE</strong> /login</pre>
+params | type | description
+:--- | :--- | :---
+ | | 
+
+type | returns
+:--- | :---
+ | 
+
+
