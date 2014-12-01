@@ -3,7 +3,7 @@
 
 ### Main summary
 * Deployment
-* API
+* [API](/KesKisPass/lbem/wiki/API)
 * Tips
 
 
