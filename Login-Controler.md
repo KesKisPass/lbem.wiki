@@ -41,7 +41,7 @@ params | type | description
 
 type | returns
 :--- | :---
-JSON String | `{   "fields" => {  "keys"=> ["", ...], "names"=> ["", ...]  }   }`
+JSON String | `{ "fields" => { "keys"=>["", ...], "names"=>["", ...] } }`
 
 
 
