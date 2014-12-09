@@ -19,7 +19,9 @@ Specify to which server you want to modify the executed code :
 `$> heroku git:remote -a keskispass` for the production server  
 `$> heroku git:remote -a staging-keskispass` for the staging server  
 
-You should now be able to `push` your modification like in any other git repository.  
+You should now be able to push your modification like in any other git repository.  
+Just mention that you aim heroku's git remote repository :  
+`$> git push heroku master`  
 In case of failure, refer to the next section.
 
 
