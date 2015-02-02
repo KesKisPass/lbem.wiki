@@ -44,6 +44,10 @@ type | returns
 JSON String | `{ "fields" => { "keys"=>["", ...], "names"=>["", ...] } }`
 
 
+i.e. :  
+`{"fields":{"keys":["email","password"],"names":["Email","Password"]}}`  
+I request from the user to provide fields "email" and "password".  
+
 
 ### Authenticate
 <pre><strong>POST</strong> /login/check</pre>
