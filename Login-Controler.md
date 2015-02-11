@@ -10,15 +10,18 @@ Summary
 
 
 ### Retrieve the form to create a new user
-<pre><strong>GET</strong> /login/create/form</pre>
+<pre><strong>GET</strong> /login/create</pre>
 params | type | description
 :--- | :--- | :---
- | | 
+ | |  
 
 type | returns
 :--- | :---
-JSON String | `{ "fields" => { "keys"=>["", ...], "names"=>["", ...] } }`
-
+JSON String | `{ "fields" => { "keys"=>["", ...], "names"=>["", ...] } }`  
+  
+i.e. :  
+`{"fields":{"keys":["email","password"],"names":["Email","Password"]}}`  
+I request from the user to provide fields "email" and "password".  
 
 
 ### Create a new user
@@ -34,7 +37,7 @@ JSON String | `{ "success" => true|false , "text" => "" }`
 
 
 ### Retrieve the form to authenticate
-<pre><strong>GET</strong> /login/check/form</pre>
+<pre><strong>GET</strong> /login/check</pre>
 params | type | description
 :--- | :--- | :---
  | | 
@@ -49,7 +52,7 @@ i.e. :
 I request from the user to provide fields "email" and "password".  
 
 
-### Authenticate
+### Authenticate from form
 <pre><strong>POST</strong> /login/check</pre>
 params | type | description
 :--- | :--- | :---
@@ -57,9 +60,15 @@ field* | String | the value for field*
 
 type | returns
 :--- | :---
-JSON String | `{ "success" => true|false }`
+JSON String | `{ "token"=>"" }`  
 
+### Authenticate from token  
+<pre><strong>POST</strong> /login/check</pre>
+params | type | description
+:--- | :--- | :---
+||
 
+The return value is the same as Authentification from form, except there is no "token" key/value pair provided.
 
 ### Log out
 <pre><strong>DELETE</strong> /login</pre>
