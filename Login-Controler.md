@@ -32,7 +32,7 @@ field* | String | the value for field*
 
 type | returns
 :--- | :---
-JSON String | `{ "success" => true|false , "text" => "" }`
+|
 
 
 
