@@ -74,7 +74,7 @@ The return value is the same as Authentification from form, except there is no "
 <pre><strong>DELETE</strong> /login</pre>
 params | type | description
 :--- | :--- | :---
- | | 
+ token | String | User's Token 
 
 type | returns
 :--- | :---
