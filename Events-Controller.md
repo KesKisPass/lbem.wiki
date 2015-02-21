@@ -1,8 +1,9 @@
 ### Summary
 
-1. [Global](/KesKisPass/lbem/wiki/Events-Controller#global)
-* [Retrieve events arround](/KesKisPass/lbem/wiki/Events-Controller#retrieve-events-arround)
-2. [Intended to users](/KesKisPass/lbem/wiki/Events-Controller#intended-to-users)
+I. [Global](/KesKisPass/lbem/wiki/Events-Controller#global)
+* [Retrieve events arround](/KesKisPass/lbem/wiki/Events-Controller#retrieve-events-arround)  
+
+II. [Intended to users](/KesKisPass/lbem/wiki/Events-Controller#intended-to-users)
 * [Retrieve events of a user](/KesKisPass/lbem/wiki/Events-Controller#retrieve-events-of-a-user)
 * [Retrieve form to create an event](/KesKisPass/lbem/wiki/Events-Controller#retrieve-a-form-to-let-the-user-create-a-new-event)
 * [Create a new event](/KesKisPass/lbem/wiki/Events-Controller#make-a-user-create-a-new-event)
