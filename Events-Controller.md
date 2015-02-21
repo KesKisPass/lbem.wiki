@@ -1,10 +1,12 @@
 ### Summary
-* [Retrieve form to create new user](/KesKisPass/lbem/wiki/Login-Controler#retrieve-the-form-to-create-a-new-user)
-* [Create new user](https://github.com/KesKisPass/lbem/wiki/Login-Controler#create-a-new-user)
-* [Retrieve form to authenticate](/KesKisPass/lbem/wiki/Login-Controler#retrieve-the-form-to-authenticate)
-* [Authenticate](/KesKisPass/lbem/wiki/Login-Controler#authenticate)
-* [Log out](/KesKisPass/lbem/wiki/Login-Controler#log-out)
 
+1. [Global](/KesKisPass/lbem/wiki/Events-Controller#global)
+* [Retrieve events arround](/KesKisPass/lbem/wiki/Events-Controller#retrieve-events-arround)
+2. [Intended to users](/KesKisPass/lbem/wiki/Events-Controller#intended-to-users)
+* [Retrieve events of a user](/KesKisPass/lbem/wiki/Events-Controller#retrieve-events-of-a-user)
+* [Retrieve form to create an event](/KesKisPass/lbem/wiki/Events-Controller#retrieve-a-form-to-let-the-user-create-a-new-event)
+* [Create a new event](/KesKisPass/lbem/wiki/Events-Controller#make-a-user-create-a-new-event)
+* [Delete an event](/KesKisPass/lbem/wiki/Events-Controller#delete-an-event-of-a-user)
 
 ***
 
