@@ -60,7 +60,7 @@ field* | String | the value for field*
 
 type | returns
 :--- | :---
-JSON String | `{ "token"=>"" }`  
+JSON String | `{ "token"=>"", "nickname"=>"" }`  
 
 ### Authenticate from token  
 <pre><strong>POST</strong> /login/check</pre>
