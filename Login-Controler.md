@@ -66,7 +66,7 @@ JSON String | `{ "token"=>"", "nickname"=>"" }`
 <pre><strong>POST</strong> /login/check</pre>
 params | type | description
 :--- | :--- | :---
-||
+token | String | User's Token
 
 The return value is the same as Authentification from form, except there is no "token" key/value pair provided.
 
