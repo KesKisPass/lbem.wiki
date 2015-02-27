@@ -24,7 +24,7 @@ params | type | description
 
 type | returns
 :--- | :---
-JSON | `{ }`
+JSON | `{"contacts":[]}`
 
 ### Invite contact
 <pre><strong>POST</strong> /users/:user_id/contact_lists/contact/:nickname </pre>
@@ -35,7 +35,7 @@ params | type | description
 
 type | returns
 :--- | :---
-JSON | `{ }`
+JSON | `{}`
 
 
 ### Delete contact
@@ -48,7 +48,7 @@ params | type | description
 
 type | returns
 :--- | :---
-JSON | `{ }`
+JSON | `{}`
 
 ## Pending management
 
@@ -60,7 +60,7 @@ params | type | description
 
 type | returns
 :--- | :---
-JSON | `{ }`
+JSON | `{"requesters":[],"requestees":[]}`
 
 ### Accept invitation
 <pre><strong>GET</strong> /users/:user_id/contact_lists/pendings/:nickname </pre>
