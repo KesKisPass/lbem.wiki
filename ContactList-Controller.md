@@ -71,7 +71,7 @@ params | type | description
 
 type | returns
 :--- | :---
-JSON | `{ }`
+JSON | `{}`
 
 ### Refuse invitation
 <pre><strong>DELETE</strong> /users/:user_id/contact_lists/pendings/:nickname </pre>
@@ -82,4 +82,4 @@ params | type | description
 
 type | returns
 :--- | :---
-JSON | `{ }`
+JSON | `{}`
