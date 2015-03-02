@@ -63,7 +63,7 @@ type | returns
 JSON | `{"requesters":[],"requestees":[]}`
 
 ### Accept invitation
-<pre><strong>GET</strong> /users/:user_id/contact_lists/pendings/:nickname </pre>
+<pre><strong>PUT</strong> /users/:user_id/contact_lists/pendings/:nickname </pre>
 params | type | description
 :--- | :--- | :---
 `user_id` | String | in route. The nickname of the user to look at.
